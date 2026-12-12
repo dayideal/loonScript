@@ -1,0 +1,35 @@
+# schwab.list — 嘉信证券（Charles Schwab）Loon 分流规则
+# 仓库：https://github.com/dayideal/loonScript
+# 远程引用（加到 Loon 配置 [Rule] 中）：
+#   RULE-SET,https://raw.githubusercontent.com/dayideal/loonScript/main/schwab.list,PROXY
+#   把 PROXY 换成你的代理策略组名（建议美区节点）
+#
+# 域名说明（2026-12-13 核验：v2fly/MetaCubeX 社区清单 + DNS 解析到嘉信 162.93.* IP 段）：
+#   schwab.com — 主站、client.schwab.com 网页交易、international.schwab.com 国际版、App 接口
+#   thinkorswim.com — thinkorswim 交易平台
+#   schwabcdn.com — CDN（裸域名无 A 记录属正常，子域名在用）
+#   schwab.com.hk / schwab.com.sg / schwab.co.uk / schwab.com.au — 香港/新加坡/英国/澳大利亚站
+#   aboutschwab.com — 公司介绍
+#   schwabassetmanagement.com — 资产管理
+#   schwabplan.com — 退休计划
+#   charlesschwab.com — 品牌域名
+#   schwabcharitable.org — 慈善基金
+#   schwabfunds.com — 基金
+#   tdameritrade.com — TD Ameritrade 旧域名（账户已迁移嘉信，保留兜底）
+# 核验排除：schwabfinancial.com、schwabbank.com（解析 IP 不在嘉信段，非嘉信所有）；
+#   schwab.ca（解析到 127.0.0.1，停放）；schwab.co.jp（无解析）
+
+DOMAIN-SUFFIX,schwab.com
+DOMAIN-SUFFIX,thinkorswim.com
+DOMAIN-SUFFIX,schwabcdn.com
+DOMAIN-SUFFIX,schwab.com.hk
+DOMAIN-SUFFIX,schwab.com.sg
+DOMAIN-SUFFIX,schwab.co.uk
+DOMAIN-SUFFIX,schwab.com.au
+DOMAIN-SUFFIX,aboutschwab.com
+DOMAIN-SUFFIX,schwabassetmanagement.com
+DOMAIN-SUFFIX,schwabplan.com
+DOMAIN-SUFFIX,charlesschwab.com
+DOMAIN-SUFFIX,schwabcharitable.org
+DOMAIN-SUFFIX,schwabfunds.com
+DOMAIN-SUFFIX,tdameritrade.com
